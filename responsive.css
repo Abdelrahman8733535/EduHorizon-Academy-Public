@@ -1,0 +1,328 @@
+/* Responsive Design */
+
+/* Tablet Styles */
+@media (max-width: 1024px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .hero-title {
+        font-size: 3rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .features-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+    }
+    
+    .books-grid {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+    }
+    
+    .registration-form-container {
+        padding: 30px;
+    }
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+    /* Header Mobile */
+    .nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: white;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+    }
+    
+    .nav.active {
+        display: block;
+    }
+    
+    .nav-list {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .mobile-menu-toggle {
+        display: block;
+    }
+    
+    .header-actions .btn-primary {
+        display: none;
+    }
+    
+    .language-switch {
+        padding: 6px 10px;
+        font-size: 0.9rem;
+    }
+    
+    /* Free Trial Notification Mobile */
+    .free-trial-notification .container {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+    
+    .notification-content {
+        justify-content: center;
+    }
+    
+    .notification-text {
+        font-size: 0.9rem;
+    }
+    
+    /* Hero Section Mobile */
+    .hero-section {
+        padding: 60px 0;
+    }
+    
+    .hero-title {
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.2rem;
+        margin-bottom: 10px;
+    }
+    
+    .hero-description {
+        font-size: 1rem;
+        margin-bottom: 30px;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .hero-buttons .btn-primary,
+    .hero-buttons .btn-secondary {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    /* Sections Mobile */
+    .features-section,
+    .books-section,
+    .registration-section,
+    .cta-section {
+        padding: 60px 0;
+    }
+    
+    .stats-section {
+        padding: 50px 0;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+        margin-bottom: 10px;
+    }
+    
+    .section-description {
+        font-size: 1rem;
+    }
+    
+    /* Features Mobile */
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    .feature-card {
+        padding: 30px 15px;
+    }
+    
+    .feature-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    }
+    
+    .feature-title {
+        font-size: 1.1rem;
+    }
+    
+    /* Stats Mobile */
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+    
+    .stat-number {
+        font-size: 2.5rem;
+    }
+    
+    /* Books Mobile */
+    .books-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    .book-image {
+        height: 250px;
+    }
+    
+    .book-content {
+        padding: 20px;
+    }
+    
+    .book-actions {
+        flex-direction: column;
+    }
+    
+    /* Registration Mobile */
+    .registration-form-container {
+        padding: 20px;
+        margin: 0 10px;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .form-section-title {
+        font-size: 1.1rem;
+    }
+    
+    /* CTA Mobile */
+    .cta-title {
+        font-size: 2rem;
+        margin-bottom: 15px;
+    }
+    
+    .cta-description {
+        font-size: 1rem;
+        margin-bottom: 30px;
+    }
+    
+    /* Footer Mobile */
+    .footer {
+        padding: 40px 0 15px;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        text-align: center;
+    }
+    
+    .footer-logo {
+        text-align: center;
+    }
+}
+
+/* Small Mobile Styles */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 10px;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .cta-title {
+        font-size: 1.8rem;
+    }
+    
+    .stat-number {
+        font-size: 2rem;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .registration-form-container {
+        margin: 0 5px;
+        padding: 15px;
+    }
+    
+    .btn-primary.large,
+    .btn-secondary.large {
+        padding: 14px 24px;
+        font-size: 16px;
+    }
+}
+
+/* RTL Mobile Adjustments */
+@media (max-width: 768px) {
+    [dir="rtl"] .nav {
+        text-align: right;
+    }
+    
+    [dir="rtl"] .nav-list {
+        align-items: flex-end;
+    }
+    
+    [dir="rtl"] .hero-buttons {
+        align-items: center;
+    }
+    
+    [dir="rtl"] .footer-content {
+        text-align: right;
+    }
+    
+    [dir="rtl"] .footer-logo {
+        text-align: right;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .free-trial-notification,
+    .header,
+    .footer,
+    .btn-primary,
+    .btn-secondary,
+    .mobile-menu-toggle {
+        display: none !important;
+    }
+    
+    body {
+        font-size: 12pt;
+        line-height: 1.4;
+        color: black;
+        background: white;
+    }
+    
+    .hero-section {
+        background: none;
+        color: black;
+        padding: 20px 0;
+    }
+    
+    .section-title {
+        color: black;
+        font-size: 18pt;
+    }
+    
+    .feature-card,
+    .book-card {
+        box-shadow: none;
+        border: 1px solid #ccc;
+        break-inside: avoid;
+    }
+}
+
